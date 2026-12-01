@@ -1,0 +1,8 @@
+{
+ "feeds": [
+  {"name":"PIB India","url":"https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3","region":"India","tier":"official"},
+  {"name":"The Hindu - Tamil Nadu","url":"https://www.thehindu.com/news/national/tamil-nadu/feeds/rss","region":"Tamil Nadu","tier":"news"},
+  {"name":"The Hindu - National","url":"https://www.thehindu.com/news/national/feeder/default.rss","region":"India","tier":"news"},
+  {"name":"Indian Express - India","url":"https://indianexpress.com/section/india/feed/","region":"India","tier":"news"}
+ ]
+}
